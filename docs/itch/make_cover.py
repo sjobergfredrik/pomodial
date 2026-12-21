@@ -1,7 +1,8 @@
 # Regenerates the itch.io cover from docs/screenshot.png (needs Pillow, macOS Avenir Next).
+import os
+
 from PIL import Image, ImageDraw, ImageFont
 
-import os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 AVENIR = "/System/Library/Fonts/Avenir Next.ttc"
 W, H = 1260, 1000                      # 2x itch.io's 630x500 cover
