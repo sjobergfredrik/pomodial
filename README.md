@@ -44,3 +44,16 @@ Playdate's Lua uses 32-bit floats. Seconds since the epoch (~8×10⁸) only reso
 ## License
 
 MIT, see [LICENSE](LICENSE). Not affiliated with Panic or Time Timer.
+
+## Launcher artwork
+
+![Pomodial launcher card](source/SystemAssets/card.png)
+
+The selected card winds up to 25 minutes over ten frames, then holds the
+same dial as the static card. List view uses a transparent 32 × 32 icon.
+The launch image matches the timer's initial screen.
+
+The PNGs are committed so a normal build needs no Python dependencies.
+With Pillow installed, run `python3 -m unittest discover -s tests -v` to
+check the assets. To regenerate them on macOS with Avenir Next installed,
+run `python3 tools/make_launcher_art.py` and rebuild with `make build`.
